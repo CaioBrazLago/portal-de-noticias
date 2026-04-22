@@ -1,0 +1,59 @@
+#most-read img {
+    object-fit: cover;
+    height: 160px;
+    border-radius: 4px;
+}
+
+#most-read .heading {
+    padding-top: 12px;
+    margin-bottom: 24px;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    border-top: solid 1px var(--stroke-color);
+
+    p {
+        font: var(--span-typography);
+        color: var( --text-color-secondary);
+    }
+}
+
+#most-read .heading .view-all {
+    justify-self: end;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font: var(--span-typography);
+    color: var(--text-color-secondary);
+}
+
+#most-read .heading .view-all::after {
+    content: "";
+    width: 16px;
+    height: 16px;
+    background: url(../assets/icons/ArrowRight-white.svg) no-repeat center/contain;
+}
+
+#most-read .heading .view-all:hover {
+    color: var(--brand-color-light);
+}
+
+#most-read .heading .view-all:hover::after {
+    background-image: url(../assets/icons/ArrowRight.svg);
+}
+
+.card-most-read {
+    position: relative;
+}
+
+.card-most-read figcaption span {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    font: 500 10px/12% "Archivo", sans-serif;
+    display: inline-block;
+    background-color: var(--brand-color-dark);
+    padding-block: 8px;
+    padding-inline: 4px;
+    border-radius: 4px;
+    letter-spacing: 4%;
+}

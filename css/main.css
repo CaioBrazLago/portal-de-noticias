@@ -1,0 +1,42 @@
+#highlights article img {
+  height: 100%;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 4px;
+}
+
+.card::before {
+  content: "";
+  inset: 0;
+  background: linear-gradient(180deg, rgba(2, 6, 23, 0) 0%, #020617 100%);
+  position: absolute;
+  top: 50%;
+}
+
+#highlights article figcaption {
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 12px;
+}
+
+#highlights article figcaption span {
+  margin-bottom: 8px;
+  font: 500 10px/12% "Archivo", sans-serif;
+}
+
+.tag {
+  display: inline-block;
+  background-color: var(--brand-color-dark);
+  padding-block: 8px;
+  padding-inline: 4px;
+  border-radius: 4px;
+  letter-spacing: 4%;
+  color: var(--text-color-primary);
+  font: 500 10px/12% "Archivo", sans-serif;
+}

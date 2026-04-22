@@ -1,0 +1,44 @@
+.grid {
+    display: grid;
+}
+
+.grid-auto-col {
+   grid-auto-flow: column;
+}
+
+.grid-col-2 {
+    grid-template-columns: 1fr 1fr;
+}
+
+.gap-16 {
+    gap: 16px;
+}
+
+
+.gap-80{
+    gap: 80px;
+}
+
+.gap-32 {
+    gap: 32px;
+}
+
+.grid-col-4 {
+   grid-template-columns: repeat(4, 292px)
+}
+
+
+.img-arrow {
+    background-image: url(../assets/icons/ArrowRight-white.svg);
+    cursor: pointer;
+    
+    width: 16px;
+    height: 16px;
+}
+
+.img-arrow:hover {
+    background-image: url(../assets/icons/ArrowRight.svg);
+       cursor: pointer;
+    height: 16px;
+}
+
